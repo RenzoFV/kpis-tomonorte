@@ -65,8 +65,8 @@ Crea un archivo `.env` en la raíz del proyecto (puedes copiar `.env.example`):
 
 ```env
 # Azure Databricks
-DATABRICKS_HOST=adb-7405610017978032.12.azuredatabricks.net
-DATABRICKS_HTTP_PATH=/sql/1.0/warehouses/b0655996b281a984
+DATABRICKS_HOST=tu_host_de_databricks.azuredatabricks.net
+DATABRICKS_HTTP_PATH=/sql/1.0/warehouses/tu_warehouse_id
 DATABRICKS_TOKEN=tu_token_aqui
 
 # Google Gemini AI
@@ -93,7 +93,6 @@ La aplicación se abrirá en `http://localhost:8501`
 tomonorte-bi-app/
 │
 ├── .env                          # Variables de entorno (NO subir a Git)
-├── .env.example                  # Ejemplo de variables de entorno
 ├── .gitignore                    # Archivos a ignorar en Git
 ├── requirements.txt              # Dependencias de Python
 ├── README.md                     # Este archivo
@@ -214,8 +213,8 @@ git push -u origin main
 4. En "Advanced settings" → "Secrets", agrega:
 
 ```toml
-DATABRICKS_HOST = "adb-7405610017978032.12.azuredatabricks.net"
-DATABRICKS_HTTP_PATH = "/sql/1.0/warehouses/b0655996b281a984"
+DATABRICKS_HOST = "tu_host_aqui"
+DATABRICKS_HTTP_PATH = "/sql/1.0/warehouses/tu_id_aqui"
 DATABRICKS_TOKEN = "tu_token_aqui"
 GOOGLE_API_KEY = "tu_api_key_aqui"
 ```

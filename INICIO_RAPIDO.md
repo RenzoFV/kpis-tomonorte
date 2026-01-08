@@ -174,7 +174,6 @@ tomonorte-bi-app/
 ├── app.py                    # ⭐ Aplicación principal
 ├── requirements.txt          # Dependencias
 ├── .env                      # 🔑 Configuración (EDITAR AQUÍ)
-├── .env.example             # Ejemplo de configuración
 ├── README.md                # Documentación completa
 ├── install.bat              # Script instalación Windows
 ├── run.bat                  # Script ejecución Windows
